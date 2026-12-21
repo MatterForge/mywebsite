@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="description" content="Explore 3D design projects from The Matter Forge.">
+  <title>Projects — The Matter Forge</title>
+  <link rel="icon" type="image/png" href="images/small_logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="The Matter Forge home">
+        <img src="images/banner.png" alt="The Matter Forge">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <div class="nav-menu" id="primary-menu">
+        <a href="index.html">Home</a>
+        <a class="active" href="projects.html">Projects</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-shell projects-page">
+    <section class="projects-intro">
+      <p class="eyebrow"><span class="status-dot"></span> DEFINE · DESIGN · REFINE</p>
+      <h1>Ideas made <span>real.</span></h1>
+      <p>A portfolio of mechanical design, robotics, prototyping, and technical experimentation. Explore the thinking behind each project, not just the finished product.</p>
+    </section>
+
+    <section class="projects-toolbar" aria-label="Project collection introduction">
+      <div>
+        <span class="toolbar-label">MY PROJECTS</span>
+        <!-- <span class="toolbar-subtitle">Selected designs and experiments</span> -->
+      </div>
+      <span class="project-count">TMF PORTFOLIO // 000</span>
+    </section>
+
+    <section class="project-grid" aria-label="Featured projects">
+
+      <!-- Project 2 -->
+      <article class="project-card">
+        <a class="project-image" href="https://github.com/MatterForge/RC-TANK">
+          <img src="images/RC-TANK.jpg" alt="RC TANK">
+          <span class="image-index">TMF / 002</span>
+          <span class="image-open" aria-hidden="true">↗</span>
+        </a>
+        <div class="project-content">
+          <div class="project-kicker">
+            <span class="project-category">PROTOTYPE</span>
+            <span class="project-status"><i></i>COMPLETED</span>
+          </div>
+          <h2>RC TANK</h2>
+          <dl class="project-details">
+            <div><dt>PROJECT TYPE</dt><dd>Robotics Experiment</dd></div>
+            <div><dt>ENGINEERING FOCUS</dt>
+              <dd>RC Control<br>
+                LiPo Battery Management
+              </dd>
+            </div>
+            <div><dt>TOOLS & TECH</dt><dd>Arduino / CAD</dd></div>
+            <div><dt>MATERIALS AND FABRICATION</dt><dd>PETG / FDM</dd></div>
+          </dl>
+
+          <div class="project-tags">
+            <span>PROJECT PERIOD: 06/2022 - 12/2022</span>
+          </div>
+          <a class="project-link" href="https://github.com/MatterForge/RC-TANK">Explore project <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <!-- Project 1 -->
+      <article class="project-card">
+        <a class="project-image" href="https://github.com/MatterForge/DARM-MK1" aria-label="View project: Project title">
+          <img src="images/DARM-MK1.jpg" alt="Replace with a descriptive photo of this project">
+          <span class="image-index">TMF / 001</span>
+          <span class="image-open" aria-hidden="true">↗</span>
+        </a>
+        <div class="project-content">
+          <div class="project-kicker">
+            <span class="project-category">PROTOTYPE</span>
+            <span class="project-status"><i></i> COMPLETED</span>
+          </div>
+          <h2>DARM-MK1</h2>
+          
+          <dl class="project-details">
+            <div><dt>PROJECT TYPE</dt><dd>Robotics Experiment</dd></div>
+            <div><dt>ENGINEERING FOCUS</dt>
+              <dd>Mechanical Design<br>
+                  C++ Code for Arduino
+              </dd>
+            </div>
+            <div><dt>TOOLS & TECH</dt><dd>Arduino / CAD</dd></div>
+            <div><dt>MATERIALS AND FABRICATION</dt><dd>PLA+ / FDM</dd></div>
+          </dl>
+
+          <div class="project-tags">
+            <span>PROJECT PERIOD: 06/2022 - 12/2022</span>
+          </div>
+          <a class="project-link" href="https://github.com/MatterForge/DARM-MK1">Explore project <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-shell footer-inner">
+      <span>© 2026 The Matter Forge</span>
+      <span>Built for curious minds and makers.</span>
+      <a href="index.html">Home ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
