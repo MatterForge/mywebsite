@@ -19,3 +19,7 @@ Open `index.html` in a browser. Keep the `images` folder alongside the HTML file
 
 ## Publish
 Upload the contents of this folder to the existing static-site host, preserving the `images/` directory and file paths. The `CNAME` file is retained from the existing site package.
+
+
+## Add project photos
+See **ADD-YOUR-PHOTOS.md**. Replace the numbered JPG files inside `images/projects/<PROJECT NAME>/` — no HTML or JavaScript editing required.
