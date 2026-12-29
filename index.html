@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="description" content="The Matter Forge — practical 3D models, guides, and creative resources.">
+  <title>The Matter Forge — Creativity Breeds Progression</title>
+  <link rel="icon" type="image/png" href="images/small_logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="The Matter Forge home">
+        <img src="images/banner.png" alt="The Matter Forge">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <div class="nav-menu" id="primary-menu">
+        <a class="active" href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About Me</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero page-shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> DEFINE · DESIGN · REFINE</p>
+        <h1>Creativity breeds <span>progression.</span></h1>
+        <p class="hero-lede">Ideas spark inspiration. Discovery gives them direction.<br>The right resources make them real.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#resources" >Explore 3D models, printed products, and guides. <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Matter Forge brand mark">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <img src="images/MF.png" alt="" class="hero-mark">
+        <span class="art-caption">THE MATTER FORGE</span>
+        <span class="art-index">EST. 2022</span>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="page-shell about-layout">
+        <div>
+          <p class="eyebrow">WHAT WE BELIEVE</p>
+          <h2>Inspiration meets <span>implementation.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p class="about-lede">We make practical, high-quality digital assets that help people move from an idea to a finished creation.</p>
+          <p>More than a library of models, Matter Forge is a place to learn, experiment, and build confidence with 3D design. Our guides, resources, and projects are made to support creators at every stage.</p>
+          <a class="button button-secondary" href="projects.html">Explore the Project Portfolio<span aria-hidden="true">↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section page-shell" id="resources">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">START HERE</p>
+          <h2>Discover, Shop & Create</h2>
+        </div>
+        <p class="section-note">My digital creations, physical products, and free resources all in one place.</p>
+      </div>
+
+      <div class="resource-grid">
+        <a class="resource-card" href="https://www.etsy.com/shop/TheMatterForge" target="_blank" rel="noopener">
+          <span class="card-number">01 // SHOP</span>
+          <span class="resource-icon"><img src="images/icons/et.png" alt=""></span>
+          <h3 class="h3">3D Print Shop</h3>
+          <p>Find our pre-made and ready to use products available on Etsy.</p>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="resource-card" href="https://thangs.com/thematterforge" target="_blank" rel="noopener">
+          <span class="card-number">02 // MEMBERSHIP</span>
+          <span class="resource-icon"><img src="images/icons/tg.png" alt=""></span>
+          <h3 class="h3">3D Model Downloads</h3>
+          <p>Explore our collection of digital models available via membership on Thangs.</p>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="resource-card" href="https://www.paypal.com/donate/?hosted_button_id=RNV76KYFBY33U" target="_blank" rel="noopener">
+          <span class="card-number">03 // DONATE</span>
+          <span class="resource-icon"><img src="images/icons/pp.png" alt=""></span>
+          <h3 class="h3">Make a Donation</h3>
+          <p>Donate to help The Matter Forge keep creating digital and physical products.</p>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="resource-card" href="https://drive.google.com/file/d/14Vxc0uYcyfyrnR5IfgSEv1DIVSVhwxZm/view?usp=sharing" target="_blank" rel="noopener">
+          <span class="card-number">04 // LEARN</span>
+          <span class="resource-icon"><img src="images/icons/gd.png" alt=""></span>
+          <h3 class="h3">Free Cura Slicing Guide</h3>
+          <p>Get started with our Cura slicing guide available via Google Drive.</p>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="contact-panel page-shell" aria-labelledby="contact-title">
+        <div class="contact-copy">
+          <p class="eyebrow">LET’S CONNECT</p>
+          <h2 id="contact-title">Have a question or an idea?</h2>
+          <p>For project questions, collaborations, or general business inquiries, use the email below.</p>
+          <a class="contact-email" href="mailto:thematterforge@gmail.com">thematterforge@gmail.com <span aria-hidden="true">↗</span></a>
+          <span class="contact-edit-note"></span>
+        </div>
+        <div class="contact-social">
+          <span class="eyebrow">FIND THE MATTER FORGE</span>
+          <div class="contact-social-links">
+            <a href="https://tiktok.com/@thematterforge" target="_blank" rel="noopener"><span class="social-option"><img src="images/icons/tt.png" alt="">TikTok</span> <span>↗</span></a>
+            <a href="https://www.youtube.com/channel/UC_wEXX0x-gQ64ZEzxQyM8Dg" target="_blank" rel="noopener"><span class="social-option"><img src="images/icons/yt.png" alt="">YouTube</span> <span>↗</span></a>
+            <a href="https://www.instagram.com/thematterforge/" target="_blank" rel="noopener"><span class="social-option"><img src="images/icons/ig.png" alt="">Instagram</span> <span>↗</span></a>
+            <a href="https://x.com/thematterforge" target="_blank" rel="noopener"><span class="social-option"><img src="images/icons/x.png" alt="">X</span> <span>↗</span></a>
+          </div>
+        </div>
+    </section>
+
+
+
+    <section class="closing page-shell">
+      <p class="eyebrow">YOUR NEXT CREATION STARTS HERE</p>
+      <h2>Make something<br><span>worth making.</span></h2>
+      <div>
+        <a class="button button-primary" href="about.html"> Words from the creator<span aria-hidden="true">↗</span></a>
+      </div>
+      
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-shell footer-inner">
+      <span>© 2022-2026 The Matter Forge</span>
+      <span>Built for curious minds and makers.</span>
+      <a href="index.html">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
