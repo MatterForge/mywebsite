@@ -1,4 +1,4 @@
-# The Matter Forge — refreshed website
+# The Matter Forge Website
 
 A responsive, static two-page website refresh for The Matter Forge.
 
